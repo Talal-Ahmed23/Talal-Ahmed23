@@ -15,17 +15,17 @@ engineering.
 
 ### Selected work
 
-**[SynAT.Vis](https://github.com/wwwtalalahmed98-collab/synatvis)** — a red-flag
+**[SynAT.Vis](https://github.com/Talal-Ahmed23/synatvis)** — a red-flag
 scanner for gene cassettes destined for *Chlamydomonas reinhardtii*. Cassettes
 designed for algal nuclear expression fail silently after synthesis, with nothing
 to say what went wrong. This locates the break across nine transcript-level modules
 and computes the minimal synonymous edit that removes each motif. Every threshold
 was set from measured false-positive rates on 500 real RefSeq sequences, then
 retested on 4,500 held-out genes.
-*Released, [runs in your browser](https://wwwtalalahmed98-collab.github.io/synatvis/),
+*Released, [runs in your browser](https://talal-ahmed23.github.io/synatvis/),
 nothing uploaded. Co-developed with Ahmed Hussain Shah.*
 
-**[PhageMatch-PK](https://github.com/wwwtalalahmed98-collab/phagematch-pk)** —
+**[PhageMatch-PK](https://github.com/Talal-Ahmed23/phagematch-pk)** —
 phage therapy only works where the target's capsule type circulates. I typed the
 capsule loci of 729 clinical *Klebsiella pneumoniae* genomes and curated 129 papers
 into a graded phage–capsule evidence table, then asked which circulating types have
@@ -36,19 +36,19 @@ reported.
 *First author on the manuscript. Code and curated data open (MIT), Zenodo
 [10.5281/zenodo.22025259](https://doi.org/10.5281/zenodo.22025259).*
 
-**[pH-switch binders](https://github.com/wwwtalalahmed98-collab/ph-switch-binders)** —
+**[pH-switch binders](https://github.com/Talal-Ahmed23/ph-switch-binders)** —
 65 de novo conditional protein binders across four challenges of the Anthropic ×
 Adaptyv Protein Design Competition 2026, plus a benchmark asking whether the field's
 scoring metrics actually predict laboratory results.
 *Submitted; competition results pending. Includes negative findings.*
 
-**[UCP-1 universal protein chassis](https://github.com/wwwtalalahmed98-collab/universal-protein-chassis)** —
+**[UCP-1 universal protein chassis](https://github.com/Talal-Ahmed23/universal-protein-chassis)** —
 a machine-readable definition of a yeast chassis for producing any protein. Give it
 a sequence; it reports which production capabilities the protein needs, which the
 host already has, and which must be engineered in.
 *Computational design only — nothing here has been built in a laboratory.*
 
-**[Khamosh Kiye Gaye](https://github.com/wwwtalalahmed98-collab/khamosh-kiye-gaye)** —
+**[Khamosh Kiye Gaye](https://github.com/Talal-Ahmed23/khamosh-kiye-gaye)** —
 not science. A bilingual site for an initiative keeping government-school students
 in Pakistan from dropping out, through mentorship and opportunity.
 
@@ -80,4 +80,5 @@ construct, it says so at the top.
 ---
 
 **[LinkedIn](https://www.linkedin.com/in/talal-ahmed-biomed)** · Haripur, Pakistan
+
 
